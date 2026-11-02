@@ -1,0 +1,6 @@
+policies/README.md
+policies/conflict-of-interest.md
+policies/gift-acceptance.md
+policies/treasury-and-digital-assets.md
+policies/document-retention.md
+assets/icons

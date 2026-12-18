@@ -4,7 +4,7 @@
 
 # ORG legal, public
 
-*The narrow public lane of the Octagon Religious Research Group's private `legal` repository: how it is laid out, and the policy skeletons ORG's officers have chosen to share.*
+*The narrow public lane of ORG's private `legal` repository: how it is laid out, and the policy skeletons ORG's officers have chosen to share.*
 
 ![Lane](https://img.shields.io/badge/lane-narrow-059669?style=flat-square)
 ![Carries](https://img.shields.io/badge/carries-policy_skeletons-064e3b?style=flat-square)
